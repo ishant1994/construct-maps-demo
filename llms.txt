@@ -11,6 +11,7 @@ Design and visualize protein and peptide constructs to investigate biological fu
 - [ChatGPT plugin zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-openai.zip): upload it under Plugins > Add > Upload plugin archive
 - [Privacy](https://github.com/ishant1994/construct-maps/blob/main/PRIVACY.md) and [terms](https://github.com/ishant1994/construct-maps/blob/main/TERMS.md)
 - [Install Construct Maps](https://ishant1994.github.io/construct-maps-demo/install/): This 42-second video shows how to install Construct Maps. Download the zip for your app from the latest release, then upload it in Claude (Customize > Plugins > Add > Upload plugin) or in ChatGPT (Plugins > Add > Upload plugin archive).
+- [Demo video](https://ishant1994.github.io/construct-maps-demo/assets/demo.mp4): A 33-second screen recording of Construct Maps designing a library of Hsp90 variants in ChatGPT, then opening its interactive map.
 
 ## Case studies
 
