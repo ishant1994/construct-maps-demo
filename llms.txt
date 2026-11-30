@@ -8,7 +8,7 @@ Design and visualize protein and peptide constructs to investigate biological fu
 
 - [Source, README and install steps](https://github.com/ishant1994/construct-maps): the plugin for Claude, Claude Code and ChatGPT, GPL-3.0-or-later
 - [Claude plugin zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-claude.zip): upload it under Customize > Plugins
-- [ChatGPT plugin zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-openai.zip): upload it in the Plugins tab
+- [ChatGPT plugin zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-openai.zip): upload it under Plugins > Add > Upload plugin archive
 - [Privacy](https://github.com/ishant1994/construct-maps/blob/main/PRIVACY.md) and [terms](https://github.com/ishant1994/construct-maps/blob/main/TERMS.md)
 
 ## Case studies
